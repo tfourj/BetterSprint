@@ -13,7 +13,6 @@ import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
-import org.lwjgl.glfw.GLFW;
 
 public class BettersprintClient implements ClientModInitializer {
     private static final Component INDICATOR_ON =
@@ -40,8 +39,8 @@ public class BettersprintClient implements ClientModInitializer {
     private void registerKeyBindings() {
         toggleSprintKey = KeyMappingHelper.registerKeyMapping(new KeyMapping(
                 "key.bettersprint.toggle_sprint",
-                InputConstants.Type.KEYSYM,
-                GLFW.GLFW_KEY_G,
+                InputConstants.Type.KEYBOARD,
+                InputConstants.KEY_G,
                 KeyMapping.Category.MOVEMENT
         ));
     }
